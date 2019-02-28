@@ -1,0 +1,1 @@
+Raised in Safari when requesting location if served over HTTP. Application must be served over HTTPS for location permission to be provided.
