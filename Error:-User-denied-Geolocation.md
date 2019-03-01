@@ -1,0 +1,1 @@
+Chrome and Safari will return this error when the user has blocked the current origin from accessing device location.
